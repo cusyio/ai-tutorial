@@ -16,6 +16,10 @@ repos:
     - id: check-yaml
     - id: check-added-large-files
       args: ['--maxkb=1024']
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: 06a39750ec31860bb44f2acf67182c40016cd1e7  # frozen: v1.32.0
+    hooks:
+    - id: zizmor
   - repo: https://github.com/sphinx-contrib/sphinx-lint
     rev: c883505f64b59c3c5c9375191e4ad9f98e727ccd # frozen: v1.0.2
     hooks:
