@@ -64,5 +64,8 @@ dev = [
 exclude-newer = "P3D"  # "3 days" in RFC 3339 format
 exclude-newer-package = { virtualenv = "P0D" }
 
+[tool.uv.audit]
+ignore-until-fixed = ["GHSA-rr9w-vmjp-9cg9"]
+
 [tool.codespell]
 skip = "*.ipynb, *.rst, *.svg, *.txt"
