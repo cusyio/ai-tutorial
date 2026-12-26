@@ -46,6 +46,7 @@ docs = [
     "sphinx_copybutton",
     "sphinx-inline-tabs",
     "sphinx-lint",
+    "sphinx-llm",
     "sphinxcontrib-svg2pdfconverter",
     "sphinxext.opengraph", # matplotlib is required for social cards
 ]

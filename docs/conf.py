@@ -53,6 +53,7 @@ extensions = [
     "sphinx.ext.intersphinx",
     "sphinx.ext.graphviz",
     "sphinx.ext.todo",
+    "sphinx_llm.txt",
     "sphinxcontrib.cairosvgconverter",
     "sphinxext.opengraph",
     "sphinx_copybutton",
@@ -217,3 +218,12 @@ def setup(app):
 # -- graphviz configuration --------------------------------------------------
 
 graphviz_output_format = "svg"
+
+
+# -- Options for llms output -------------------------------------------------
+
+llms_txt_full_build = True
+# Write one Markdown copy per page (page.md) instead of two.
+llms_txt_suffix_mode = "replace"
+# Links are relative without a canonical URL, so local builds work too.
+markdown_http_base = html_baseurl
